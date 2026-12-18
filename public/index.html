@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Onda • Estúdio de podcasts</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <strong
+          ><svg width="38" height="36" viewBox="0 0 38 36" aria-hidden="true">
+            <path
+              d="M3 14v8M11 7v22M19 3v30M27 10v16M35 15v6"
+              stroke="currentColor"
+              stroke-width="5"
+              stroke-linecap="round"
+            /></svg
+          >onda</strong
+        >
+        <nav>
+          <button id="all" aria-pressed="true">Biblioteca</button
+          ><button id="subs" aria-pressed="false">Assinaturas</button>
+          <button id="fav">Favoritos</button
+          ><button id="history">Histórico</button
+          ><button id="stats">Audiência</button>
+        </nav>
+        <button id="theme" aria-label="Alternar tema"></button>
+        <button class="primary" id="new">+ Novo podcast</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="row">
+        <div>
+          <small>ESTÚDIO DE PODCASTS</small>
+          <h1>Minha biblioteca</h1>
+        </div>
+        <input
+          type="search"
+          id="query"
+          placeholder="Buscar título ou categoria"
+          aria-label="Buscar título ou categoria"
+        />
+      </section>
+      <div id="summary"></div>
+      <section hidden id="dashboard"></section>
+      <div id="cards"></div>
+      <section class="row">
+        <h2>Episódios recentes</h2>
+        <button id="add" class="primary">↑ Enviar episódio</button>
+      </section>
+      <div id="list"></div>
+    </main>
+    <footer hidden>
+      <div class="wrap">
+        <b id="now"></b><audio></audio
+        ><button id="toggle" aria-label="Reproduzir"></button>
+        <div id="scope">
+          <canvas width="960" height="88" id="wave"></canvas
+          ><input
+            id="seek"
+            aria-label="Posição do áudio"
+            type="range"
+            min="0"
+            max="1000"
+            value="0"
+          />
+        </div>
+        <output id="time">0:00</output
+        ><input
+          id="volume"
+          aria-label="Volume"
+          type="range"
+          min="0"
+          max="1"
+          step=".01"
+          value="1"
+        />
+        <button id="stop" aria-label="Fechar player">✕</button>
+      </div>
+    </footer>
+    <dialog>
+      <form>
+        <div class="row">
+          <h2></h2>
+          <button type="button" id="close" aria-label="Fechar">✕</button>
+        </div>
+        <fieldset id="pod">
+          <label
+            >Nome do podcast<input name="name" maxlength="60" required
+          /></label>
+          <label
+            >Categoria<input name="category" maxlength="32" required
+          /></label>
+        </fieldset>
+        <fieldset id="ep">
+          <label>Podcast<select name="show" required></select></label>
+          <label
+            >Título do episódio<input name="title" maxlength="100" required
+          /></label>
+          <label
+            >Arquivo MP3 de até 100 MB<input
+              type="file"
+              name="mp3"
+              accept=".mp3,audio/mpeg"
+              required
+          /></label>
+        </fieldset>
+        <p role="alert"></p>
+        <button class="primary" id="save">Salvar</button>
+      </form>
+    </dialog>
+    <input
+      hidden
+      type="file"
+      accept="image/png,image/jpeg,image/webp"
+      id="picture"
+    />
+    <dialog id="confirm">
+      <h2>Excluir episódio?</h2>
+      <p></p>
+      <div class="row">
+        <button id="cancel">Cancelar</button
+        ><button id="remove">Excluir</button>
+      </div>
+    </dialog>
+  </body>
+</html>
