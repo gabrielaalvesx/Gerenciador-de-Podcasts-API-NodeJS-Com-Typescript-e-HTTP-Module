@@ -6,7 +6,7 @@
   <strong>Node.js 24+</strong> &nbsp; · &nbsp; TypeScript &nbsp; · &nbsp; HTTP nativo &nbsp; · &nbsp; SQLite &nbsp; · &nbsp; Web Audio
 </p>
 <p align="center">
-  <a href="https://onda-podcasts-gabriela-v2.youtubekiki192.chatgpt.site"><strong>Abrir demonstração</strong></a>
+  <a href="https://gabrielaalvesx.github.io/onda/"><strong>Abrir demonstração</strong></a>
   &nbsp; · &nbsp;
   <a href="docs/Onda-Demo.mp4"><strong>▶ Vídeo completo com áudio (2min40s)</strong></a>
   &nbsp; · &nbsp;
@@ -19,7 +19,7 @@
 
 ## Experimente o Onda
 
-Abra a [demonstração pública](https://onda-podcasts-gabriela-v2.youtubekiki192.chatgpt.site), toque uma das três vinhetas e avance até a metade pela onda sonora. Depois, abra **Histórico** e **Audiência**. Cada início de reprodução aparece no histórico e alimenta os gráficos. Avançar a faixa ou retomar uma pausa mantém a mesma contagem.
+Abra a [demonstração pública](https://gabrielaalvesx.github.io/onda/), toque uma das três vinhetas e avance até a metade pela onda sonora. Depois, abra **Histórico** e **Audiência**. Cada início de reprodução aparece no histórico e alimenta os gráficos. Avançar a faixa ou retomar uma pausa mantém a mesma contagem.
 
 | Ambiente | Onde os dados ficam | O que explorar |
 | --- | --- | --- |
